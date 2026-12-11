@@ -1,6 +1,6 @@
 <h1 align="center">Wyv</h1>
 🌍 Languages: 🇪🇸🇺🇸🇫🇷🇩🇪<br><br>
-💻 Programming Languages: C++, Java<br><br>
+💻 Technologies: C, C++, Java, Python, Docker, HTML, CSS, JavaScript<br><br>
 🏫 Studying at UTFSM (6th semester)<br><br>
 🌱 Coding since 2022<br><br>
 🌱 3D printing & drawings as well<br><br>
