@@ -7,7 +7,7 @@ I know a little bit of this, a little bit of that.
 - Studying at UTFSM (7th semester)
 - Hobbies: 3D printing & drawings
 
-- Interested in furthering Java, Kotlin, and Typescript.
+- Interested in furthering my knowledge in Java, Kotlin, and Typescript.
 
 ✉️ Contact: bleivah@usm.cl
 
